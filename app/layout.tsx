@@ -1,21 +1,15 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
 import Script from 'next/script';
+// Self-hosted fonts (no build-time or runtime requests to Google).
+import '@fontsource-variable/inter';
+import '@fontsource-variable/plus-jakarta-sans';
+import '@fontsource-variable/plus-jakarta-sans/wght-italic.css';
 import './globals.css';
 import { SiteHeader } from '@/components/site-header';
 import { SiteFooter } from '@/components/site-footer';
 import { JsonLd } from '@/components/json-ld';
 import { SITE } from '@/lib/site';
 import { orgJsonLd, websiteJsonLd } from '@/lib/jsonld';
-
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
-const display = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  variable: '--font-display',
-  display: 'swap',
-  weight: ['600', '700', '800'],
-  style: ['normal', 'italic'],
-});
 
 const DEFAULT_TITLE = `${SITE.name} | Cold Chain, Sterile Packaging & Pharmacy Supplies`;
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
@@ -52,7 +46,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${display.variable}`}>
+    <html lang="en">
       <head>
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable site summary" />
       </head>

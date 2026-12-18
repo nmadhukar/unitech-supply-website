@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --font-inter: 'Inter Variable';
+    --font-display: 'Plus Jakarta Sans Variable';
+  }
   html {
     scroll-behavior: smooth;
     /* Anchor links land below the sticky header */
