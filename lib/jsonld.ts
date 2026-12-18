@@ -1,6 +1,8 @@
 import { SITE } from './site';
 import { CATEGORIES, PRODUCTS, productPath, type Product } from './products';
-import { FAQS, type Faq } from './faq';
+import { FAQS } from './faq';
+import type { Guide } from './guides';
+import { GLOSSARY, termId } from './glossary';
 
 const base = SITE.url;
 
@@ -125,7 +127,7 @@ export function itemListJsonLd(name: string, products: Product[]) {
   };
 }
 
-export function faqJsonLd(items: Faq[] = FAQS) {
+export function faqJsonLd(items: { q: string; a: string }[] = FAQS) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -133,6 +135,54 @@ export function faqJsonLd(items: Faq[] = FAQS) {
       '@type': 'Question',
       name: f.q,
       acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
+}
+
+// FAQPage for one product's own questions (product pages).
+export function productFaqJsonLd(p: Product) {
+  return faqJsonLd(p.faqs);
+}
+
+export function articleJsonLd(g: Guide) {
+  const url = `${base}/resources/${g.slug}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    headline: g.title,
+    description: g.description,
+    url,
+    mainEntityOfPage: url,
+    datePublished: g.published,
+    dateModified: g.published,
+    articleSection: g.topic,
+    inLanguage: 'en-US',
+    image: `${base}/opengraph-image`,
+    author: { '@type': 'Organization', name: SITE.name, url: base },
+    publisher: { '@id': `${base}/#organization` },
+    about: g.relatedProducts
+      .map((slug) => PRODUCTS.find((p) => p.slug === slug))
+      .filter((p): p is Product => Boolean(p))
+      .map((p) => ({ '@type': 'Product', name: p.name, url: `${base}${productPath(p)}` })),
+  };
+}
+
+export function glossaryJsonLd() {
+  const url = `${base}/resources/glossary`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    '@id': `${url}#terms`,
+    name: 'Glossary of Cold Chain and Pharmaceutical Packaging Terms',
+    url,
+    publisher: { '@id': `${base}/#organization` },
+    hasDefinedTerm: GLOSSARY.map((t) => ({
+      '@type': 'DefinedTerm',
+      name: t.term,
+      description: t.definition,
+      url: `${url}#${termId(t.term)}`,
+      inDefinedTermSet: `${url}#terms`,
     })),
   };
 }

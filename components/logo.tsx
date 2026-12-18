@@ -49,7 +49,7 @@ export function Logo({ mono = false, className = '' }: { mono?: boolean; classNa
           Unitech
         </span>
         <span
-          className={`mt-1 text-[0.6rem] font-semibold uppercase tracking-[0.34em] ${mono ? 'text-white/70' : 'text-leaf-700'}`}
+          className={`mt-0.5 text-[0.78rem] font-semibold tracking-[0.06em] ${mono ? 'text-white/75' : 'text-leaf-700'}`}
         >
           Supply
         </span>

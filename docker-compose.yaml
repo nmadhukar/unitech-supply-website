@@ -27,7 +27,7 @@ services:
     expose:
       - "3000"
     ports:
-      # Host port for the DC3 edge (VM 100 Traefik) to reach. The container listens on 3000.
+      # Host port the reverse proxy forwards to. The container listens on 3000.
       - "${HOST_PORT:-4199}:3000"
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3000/ >/dev/null 2>&1 || exit 1"]

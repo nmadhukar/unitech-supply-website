@@ -23,8 +23,8 @@ export default function IndustriesPage() {
   return (
     <>
       <PageHero
-        eyebrow="Industries we serve"
-        title="Supply built around the way your sector works."
+        eyebrow="Industries We Serve"
+        title="Supply Built Around the Way Your Sector Works"
         lead="Regulations, volumes and shipping lanes differ from one customer to the next. We tailor products, documentation and packaging to each."
         crumbs={crumbs}
       >
@@ -69,7 +69,7 @@ export default function IndustriesPage() {
                   </div>
                 </div>
                 <div className="rounded-2xl bg-ink-50 p-6 sm:p-7">
-                  <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-leaf-700">How we help</h3>
+                  <h3 className="text-base font-semibold text-leaf-700">How We Help</h3>
                   <div className="mt-5">
                     <CheckList items={ind.needs} />
                   </div>

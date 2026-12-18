@@ -66,6 +66,6 @@ export const NAV = [
   { label: 'Industries', href: '/industries' },
   { label: 'Custom Kitting', href: '/custom-kitting' },
   { label: 'Quality', href: '/quality' },
+  { label: 'Resources', href: '/resources' },
   { label: 'About', href: '/about' },
-  { label: 'FAQ', href: '/faq' },
 ] as const;

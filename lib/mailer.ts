@@ -45,7 +45,7 @@ export async function sendQuoteEmail(q: QuotePayload): Promise<{ ok: boolean; re
   const html = `
   <div style="font-family:Inter,Arial,sans-serif;color:#0f172a;max-width:620px;margin:0 auto">
     <div style="background:#101f63;color:#fff;padding:22px 24px;border-radius:14px 14px 0 0">
-      <div style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b2e4bd;font-weight:700">Unitech Supply · Website quote request</div>
+      <div style="font-size:13px;color:#b2e4bd;font-weight:700">Unitech Supply · Website Quote Request</div>
       <div style="font-size:20px;font-weight:700;margin-top:6px">${esc(q.interest)}${q.product ? ` · ${esc(q.product)}` : ''}</div>
     </div>
     <div style="border:1px solid #e2e8f0;border-top:0;padding:22px 24px;border-radius:0 0 14px 14px">

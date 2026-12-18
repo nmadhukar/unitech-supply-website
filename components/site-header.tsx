@@ -44,7 +44,7 @@ export function SiteHeader() {
       {/* utility bar */}
       <div className="hidden bg-navy-950 text-[0.8rem] text-white/75 md:block">
         <div className="container-x flex h-9 items-center justify-between">
-          <p className="truncate">Pharmaceutical &amp; healthcare supply partner · Bedford, Massachusetts</p>
+          <p className="truncate">Pharmaceutical and Healthcare Supply · Bedford, Massachusetts</p>
           <div className="flex items-center gap-6">
             <a href={SITE.phoneHref} className="inline-flex items-center gap-1.5 transition hover:text-white">
               <Icon.Phone className="h-3.5 w-3.5" /> {SITE.phone}
@@ -150,7 +150,7 @@ export function SiteHeader() {
 
           <div className="flex items-center gap-2">
             <Link href="/contact#quote" className="btn-primary hidden !px-5 !py-2.5 sm:inline-flex">
-              Request a quote
+              Request a Quote
             </Link>
             <button
               type="button"
@@ -174,7 +174,7 @@ export function SiteHeader() {
         }`}
       >
         <nav aria-label="Mobile" className="container-x py-6">
-          <p className="eyebrow">Products</p>
+          <p className="eyebrow">Product Lines</p>
           <ul className="mt-3 grid gap-1">
             {CATEGORIES.map((c) => {
               const CatIcon = CATEGORY_ICON[c.slug];
@@ -206,7 +206,7 @@ export function SiteHeader() {
           </ul>
           <div className="mt-6 grid gap-3">
             <Link href="/contact#quote" className="btn-primary w-full">
-              Request a quote
+              Request a Quote
             </Link>
             <a href={SITE.phoneHref} className="btn-outline w-full">
               <Icon.Phone className="h-4 w-4" /> {SITE.phone}

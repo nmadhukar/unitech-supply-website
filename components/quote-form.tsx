@@ -4,13 +4,13 @@ import { useEffect, useState } from 'react';
 import { Icon } from './icons';
 
 const INTERESTS = [
-  'Cold chain packaging',
-  'Sterile vial packaging',
-  'Pharmacy supplies',
-  'Diagnostic collection kits',
-  'Custom kitting / private label',
-  'Documentation (COA, SDS, specs)',
-  'Samples or pilot batch',
+  'Cold Chain Packaging',
+  'Sterile Vial Packaging',
+  'Pharmacy Supplies',
+  'Diagnostic Collection Kits',
+  'Custom Kitting or Private Label',
+  'Documentation (COA, SDS, Specifications)',
+  'Samples or Pilot Batch',
   'Other',
 ];
 
@@ -78,10 +78,10 @@ export function QuoteForm({ salesEmail }: { salesEmail: string }) {
         <span className="grid h-12 w-12 place-items-center rounded-full bg-leaf-600 text-white">
           <Icon.Check className="h-6 w-6" />
         </span>
-        <h3 className="text-xl">Thank you. Your request is on its way.</h3>
+        <h3 className="text-xl">Thank You for Your Request</h3>
         <p className="text-ink-600">Our team will review it and reply by email. For anything urgent, call 800-662-0130.</p>
         <button type="button" onClick={() => setStatus('idle')} className="link">
-          Send another request
+          Send Another Request
         </button>
       </div>
     );
@@ -91,7 +91,7 @@ export function QuoteForm({ salesEmail }: { salesEmail: string }) {
     <form onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2" noValidate={false}>
       <div>
         <label htmlFor="q-name" className="text-sm font-semibold text-ink-800">
-          Full name <span className="text-leaf-700">*</span>
+          Full Name <span className="text-leaf-700">*</span>
         </label>
         <input id="q-name" name="name" required autoComplete="name" className={field} />
       </div>
@@ -103,7 +103,7 @@ export function QuoteForm({ salesEmail }: { salesEmail: string }) {
       </div>
       <div>
         <label htmlFor="q-email" className="text-sm font-semibold text-ink-800">
-          Work email <span className="text-leaf-700">*</span>
+          Work Email <span className="text-leaf-700">*</span>
         </label>
         <input id="q-email" name="email" type="email" required autoComplete="email" className={field} />
       </div>
@@ -115,7 +115,7 @@ export function QuoteForm({ salesEmail }: { salesEmail: string }) {
       </div>
       <div>
         <label htmlFor="q-interest" className="text-sm font-semibold text-ink-800">
-          I&apos;m interested in
+          Area of Interest
         </label>
         <select id="q-interest" name="interest" className={field} defaultValue={INTERESTS[0]}>
           {INTERESTS.map((i) => (
@@ -125,13 +125,13 @@ export function QuoteForm({ salesEmail }: { salesEmail: string }) {
       </div>
       <div>
         <label htmlFor="q-quantity" className="text-sm font-semibold text-ink-800">
-          Estimated quantity
+          Estimated Quantity
         </label>
         <input id="q-quantity" name="quantity" placeholder="e.g. 2,000 units / month" className={field} />
       </div>
       <div className="sm:col-span-2">
         <label htmlFor="q-product" className="text-sm font-semibold text-ink-800">
-          Product or product code
+          Product or Product Code
         </label>
         <input
           id="q-product"
@@ -144,7 +144,7 @@ export function QuoteForm({ salesEmail }: { salesEmail: string }) {
       </div>
       <div className="sm:col-span-2">
         <label htmlFor="q-message" className="text-sm font-semibold text-ink-800">
-          How can we help? <span className="text-leaf-700">*</span>
+          How Can We Help? <span className="text-leaf-700">*</span>
         </label>
         <textarea
           id="q-message"
@@ -173,7 +173,7 @@ export function QuoteForm({ salesEmail }: { salesEmail: string }) {
           .
         </p>
         <button type="submit" disabled={status === 'sending'} className="btn-primary shrink-0 disabled:opacity-60">
-          {status === 'sending' ? 'Sending…' : 'Send request'} <Icon.Arrow className="h-4 w-4" />
+          {status === 'sending' ? 'Sending…' : 'Send Request'} <Icon.Arrow className="h-4 w-4" />
         </button>
       </div>
     </form>

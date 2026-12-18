@@ -90,7 +90,7 @@ export function PageHero({
 }
 
 export function CtaBand({
-  title = 'Tell us what you ship. We will build the supply around it.',
+  title = 'Ready to Simplify Your Supply?',
   lead = 'Send us your product list, volumes and timeline, and our team will come back with options, pricing and lead times.',
 }: {
   title?: string;
@@ -109,7 +109,7 @@ export function CtaBand({
             </div>
             <div className="flex flex-wrap gap-3 lg:justify-end">
               <Link href="/contact#quote" className="btn-light">
-                Request a quote <Icon.Arrow className="h-4 w-4" />
+                Request a Quote <Icon.Arrow className="h-4 w-4" />
               </Link>
               <a href="tel:+18006620130" className="btn-ghost-light">
                 <Icon.Phone className="h-4 w-4" /> 800-662-0130
@@ -168,7 +168,7 @@ export function ProductCard({ product }: { product: Product }) {
         <h3 className="text-lg leading-snug">{product.name}</h3>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-600">{product.tagline}</p>
         <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-navy-700">
-          View specifications <Icon.Arrow className="h-4 w-4 transition group-hover:translate-x-1" />
+          View Specifications <Icon.Arrow className="h-4 w-4 transition group-hover:translate-x-1" />
         </span>
       </div>
     </Link>
@@ -177,7 +177,7 @@ export function ProductCard({ product }: { product: Product }) {
 
 export function DataTable({ table }: { table: Table }) {
   return (
-    <figure>
+    <figure className="min-w-0">
       <figcaption className="mb-3 text-base font-semibold text-navy-950">{table.title}</figcaption>
       <div className="overflow-x-auto rounded-2xl border border-ink-200">
         <table className="w-full min-w-[32rem] text-left text-sm">
@@ -220,17 +220,17 @@ export function HoldTimeChart() {
   return (
     <figure className="card p-6 sm:p-8">
       <figcaption>
-        <p className="text-base font-semibold text-navy-950">Hours below 8 °C by packout</p>
+        <p className="text-base font-semibold text-navy-950">Hours Below 8 °C by Packout</p>
         <p className="mt-1 text-sm text-ink-500">From Unitech&apos;s seasonal packout guide, based on validation data.</p>
       </figcaption>
       <ul className="mt-7 space-y-5">
         {PACKOUT_GUIDE.map((r) => (
-          <li key={r.configuration} title={`${r.configuration} (${r.season.toLowerCase()}, ${r.scenario.toLowerCase()}): ${r.hold}`}>
+          <li key={r.configuration} title={`${r.configuration} (${r.season}, ${r.scenario}): ${r.hold}`}>
             <div className="flex items-baseline justify-between gap-4 text-sm">
               <span className="text-ink-700">
                 {r.configuration}
                 <span className="ml-2 text-xs text-ink-500">
-                  {r.scenario}, {r.season.toLowerCase()}
+                  {r.scenario} · {r.season}
                 </span>
               </span>
               <span className="shrink-0 font-semibold tabular-nums text-navy-950">{r.hours} h</span>

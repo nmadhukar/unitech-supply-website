@@ -31,7 +31,7 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About Unitech Supply"
-        title="A dependable, agile partner in pharmaceutical supply."
+        title="A Dependable, Agile Partner in Pharmaceutical Supply"
         lead="We help healthcare providers, pharmaceutical companies and research institutions get the packaging, consumables and cold chain solutions they rely on, with quality and compliance built in."
         crumbs={crumbs}
         art={<HeroArt className="w-full" />}
@@ -40,9 +40,9 @@ export default function AboutPage() {
       <section id="mission" className="section">
         <div className="container-x grid items-center gap-12 lg:grid-cols-[1fr_1.2fr]">
           <div>
-            <p className="eyebrow">Our mission</p>
+            <p className="eyebrow">Our Mission</p>
             <h2 className="mt-4 text-balance text-3xl sm:text-4xl">
-              To be a trusted global partner in pharmaceutical supply.
+              To Be a Trusted Global Partner in Pharmaceutical Supply
             </h2>
           </div>
           <p className="text-pretty text-xl leading-relaxed text-ink-600">
@@ -72,7 +72,7 @@ export default function AboutPage() {
             </span>
             <div className="relative grid gap-12 lg:grid-cols-[0.8fr_1.6fr]">
               <div>
-                <p className="eyebrow">A message from our President</p>
+                <p className="eyebrow">A Message from Our President</p>
                 <div className="mt-8 flex items-center gap-4">
                   <span className="grid h-16 w-16 place-items-center rounded-full bg-navy-800 font-display text-xl font-bold text-white">WM</span>
                   <div>
@@ -118,16 +118,16 @@ export default function AboutPage() {
       <section className="section bg-soft-sky">
         <div className="container-x grid gap-12 lg:grid-cols-2">
           <SectionHeading
-            eyebrow="What we do"
-            title="Four product lines, one standard of service."
+            eyebrow="What We Do"
+            title="Four Product Lines, One Standard of Service"
             lead="Cold chain packaging, ready-to-use sterile vial sets, pharmacy supplies and diagnostic collection kits, each available with custom kitting, private label and full documentation."
           />
           <div className="grid gap-4 sm:grid-cols-2">
             {[
-              ['Cold chain packaging', '/products/cold-chain', Icon.Snow],
-              ['Sterile vial packaging', '/products/pharmaceutical-packaging', Icon.Vial],
-              ['Pharmacy supplies', '/products/pharmacy-supplies', Icon.Syringe],
-              ['Diagnostic collection kits', '/products/diagnostic-collection-kits', Icon.Flask],
+              ['Cold Chain Packaging', '/products/cold-chain', Icon.Snow],
+              ['Sterile Vial Packaging', '/products/pharmaceutical-packaging', Icon.Vial],
+              ['Pharmacy Supplies', '/products/pharmacy-supplies', Icon.Syringe],
+              ['Diagnostic Collection Kits', '/products/diagnostic-collection-kits', Icon.Flask],
             ].map(([label, href, I]) => {
               const C = I as typeof Icon.Snow;
               return (
@@ -155,7 +155,7 @@ export default function AboutPage() {
               <p className="mt-1 text-ink-600">{ADDRESS_ONE_LINE}</p>
             </div>
             <a href={SITE.mapUrl} target="_blank" rel="noopener noreferrer" className="btn-outline">
-              Get directions
+              Get Directions
             </a>
           </div>
         </div>

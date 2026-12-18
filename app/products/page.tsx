@@ -8,7 +8,7 @@ import { breadcrumbJsonLd, itemListJsonLd } from '@/lib/jsonld';
 import { pageMetadata } from '@/lib/metadata';
 
 export const metadata = pageMetadata({
-  title: 'Products: Cold Chain, Vials, Pharmacy & Collection Kits',
+  title: 'Products: Cold Chain, Sterile Vials, Pharmacy Kits',
   description:
     'Browse the Unitech Supply catalog: ThermPak cold chain mailers, RTU sterile vial sets, injection kits, insulin syringes, prep pads and diagnostic collection kits.',
   path: '/products',
@@ -23,8 +23,8 @@ export default function ProductsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Products & solutions"
-        title="Everything you need to ship cold, fill sterile and fulfill faster."
+        eyebrow="Products and Solutions"
+        title="Everything You Need to Ship Cold, Fill Sterile and Fulfill Faster"
         lead="Four product lines, sourced from FDA-registered, GMP-compliant and ISO-certified manufacturers and backed by full documentation. Every item can be customized, branded or built into a kit."
         crumbs={crumbs}
         art={<CategoryArt kind="cold-chain" className="w-full rounded-3xl bg-white/95 shadow-lift" />}
@@ -49,7 +49,7 @@ export default function ProductsPage() {
               <SectionHeading eyebrow={c.eyebrow} title={c.name} lead={c.intro[0]} />
               <div className="lg:text-right">
                 <Link href={`/products/${c.slug}`} className="btn-outline">
-                  {c.name} overview <Icon.Arrow className="h-4 w-4" />
+                  {c.name} Overview <Icon.Arrow className="h-4 w-4" />
                 </Link>
               </div>
             </div>
@@ -62,7 +62,7 @@ export default function ProductsPage() {
         </section>
       ))}
 
-      <CtaBand title="Need something not listed here?" lead="We source to specification. Tell us the product, standard and volume you need and we will find a qualified option." />
+      <CtaBand title="Need Something Not Listed Here?" lead="We source to specification. Tell us the product, standard and volume you need and we will find a qualified option." />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
       <JsonLd data={itemListJsonLd('Unitech Supply products', PRODUCTS)} />
     </>

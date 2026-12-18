@@ -41,7 +41,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold uppercase tracking-[0.16em] !text-white">Products</h2>
+            <h2 className="text-base font-semibold !text-white">Products</h2>
             <ul className="mt-4 space-y-2.5 text-sm">
               {CATEGORIES.map((c) => (
                 <li key={c.slug}>
@@ -52,22 +52,23 @@ export function SiteFooter() {
               ))}
               <li>
                 <Link href="/custom-kitting" className="transition hover:text-white">
-                  Custom kitting &amp; private label
+                  Custom Kitting and Private Label
                 </Link>
               </li>
             </ul>
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold uppercase tracking-[0.16em] !text-white">Company</h2>
+            <h2 className="text-base font-semibold !text-white">Company</h2>
             <ul className="mt-4 space-y-2.5 text-sm">
               {[
-                ['About us', '/about'],
-                ['Industries we serve', '/industries'],
-                ['Quality & compliance', '/quality'],
+                ['About Us', '/about'],
+                ['Industries We Serve', '/industries'],
+                ['Quality and Compliance', '/quality'],
+                ['Resources', '/resources'],
                 ['FAQ', '/faq'],
                 ['Contact', '/contact'],
-                ['Privacy policy', '/privacy-policy'],
+                ['Privacy Policy', '/privacy-policy'],
               ].map(([label, href]) => (
                 <li key={href}>
                   <Link href={href} className="transition hover:text-white">
@@ -79,7 +80,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold uppercase tracking-[0.16em] !text-white">Get in touch</h2>
+            <h2 className="text-base font-semibold !text-white">Get in Touch</h2>
             <address className="mt-4 space-y-3.5 text-sm not-italic">
               <a href={SITE.phoneHref} className="flex items-start gap-3 transition hover:text-white">
                 <Icon.Phone className="mt-0.5 h-4 w-4 shrink-0 text-leaf-300" />

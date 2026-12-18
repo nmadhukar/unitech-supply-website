@@ -8,7 +8,7 @@ import { pageMetadata } from '@/lib/metadata';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Custom Kitting & Private Label',
+  title: 'Custom Kitting and Private Label',
   description:
     'Custom injection kits, vial and seal sets, branded cold chain mailers and private label syringes, pads and collection kits, built to your specification.',
   path: '/custom-kitting',
@@ -16,61 +16,61 @@ export const metadata = pageMetadata({
 
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Custom kitting', path: '/custom-kitting' },
+  { name: 'Custom Kitting', path: '/custom-kitting' },
 ];
 
 const OFFERS = [
   {
     icon: Icon.Kit,
-    title: 'Custom kits',
+    title: 'Custom Kits',
     body: 'Injection kits, vial / stopper / seal sets and collection kits assembled to your component list and delivered shipment-ready.',
-    link: { href: '/products/pharmacy-supplies/injection-kits', label: 'Injection kits' },
+    link: { href: '/products/pharmacy-supplies/injection-kits', label: 'Injection Kits' },
   },
   {
     icon: Icon.Tag,
-    title: 'Private label & OEM',
+    title: 'Private Label and OEM',
     body: 'Your brand on insulin syringes, alcohol prep pads, collection kits and inserts, with custom sizes, formats and packaging.',
-    link: { href: '/products/pharmacy-supplies', label: 'Pharmacy supplies' },
+    link: { href: '/products/pharmacy-supplies', label: 'Pharmacy Supplies' },
   },
   {
     icon: Icon.Box,
-    title: 'Branded cold chain',
+    title: 'Branded Cold Chain',
     body: 'ThermPak mailers printed with your logo, plus packout configurations matched to your lanes and seasons.',
-    link: { href: '/products/cold-chain/thermpak-insulated-mailers', label: 'ThermPak mailers' },
+    link: { href: '/products/cold-chain/thermpak-insulated-mailers', label: 'ThermPak Mailers' },
   },
   {
     icon: Icon.Layers,
-    title: 'Labels, barcodes & inserts',
+    title: 'Labels, Barcodes and Inserts',
     body: 'Printed tubes, barcode labels, instruction cards and tracking magnets that fit your lab or pharmacy workflow.',
-    link: { href: '/products/diagnostic-collection-kits', label: 'Collection kits' },
+    link: { href: '/products/diagnostic-collection-kits', label: 'Collection Kits' },
   },
 ];
 
 const OPTIONS: [string, string][] = [
-  ['Injection kits', 'Components, quantities, sleeve and inserts'],
-  ['Vial sets', 'Vial size, stopper type, cap color, nest tray or PP box'],
-  ['ThermPak mailers', 'Logo and branding'],
-  ['Insulin syringes', 'Needle length, packaging, private label'],
-  ['Alcohol prep pads', 'Branding, size, alcohol %, packaging'],
-  ['Swab kits', 'Swab length, tube color, label design'],
-  ['Oral fluid kits', 'Tube printing, barcode labels, export packaging'],
-  ['Urine kits', 'Cup color and volume, branding, labels'],
-  ['Dried blood spot kits', 'Branding, printed bags, labeling'],
+  ['Injection Kits', 'Components, quantities, sleeve and inserts'],
+  ['Vial Sets', 'Vial size, stopper type, cap color, nest tray or PP box'],
+  ['ThermPak Mailers', 'Logo and branding'],
+  ['Insulin Syringes', 'Needle length, packaging, private label'],
+  ['Alcohol Prep Pads', 'Branding, size, alcohol %, packaging'],
+  ['Swab Kits', 'Swab length, tube color, label design'],
+  ['Oral Fluid Kits', 'Tube printing, barcode labels, export packaging'],
+  ['Urine Kits', 'Cup color and volume, branding, labels'],
+  ['Dried Blood Spot Kits', 'Branding, printed bags, labeling'],
 ];
 
 export default function CustomKittingPage() {
   return (
     <>
       <PageHero
-        eyebrow="Custom kitting & private label"
-        title="Your components. Your brand. Shipment-ready."
+        eyebrow="Custom Kitting and Private Label"
+        title="Your Components and Your Brand, Delivered Shipment-Ready"
         lead="We assemble, label and pack to your specification, so your team stops repacking and your patients receive a kit that looks and works like it was made for them."
         crumbs={crumbs}
         art={<CategoryArt kind="pharmacy" className="w-full rounded-3xl bg-white/95 shadow-lift" />}
       >
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/contact?product=Custom%20kit#quote" className="btn-light">
-            Start a custom kit <Icon.Arrow className="h-4 w-4" />
+            Start a Custom Kit <Icon.Arrow className="h-4 w-4" />
           </Link>
         </div>
       </PageHero>
@@ -78,8 +78,8 @@ export default function CustomKittingPage() {
       <section className="section">
         <div className="container-x">
           <SectionHeading
-            eyebrow="What we build"
-            title="From a single branded sachet to a complete patient kit."
+            eyebrow="What We Build"
+            title="From a Single Branded Sachet to a Complete Patient Kit"
             lead="Every service draws on the same qualified supplier network and documentation as our standard catalog."
           />
           <div className="mt-12 grid gap-6 md:grid-cols-2">
@@ -107,8 +107,8 @@ export default function CustomKittingPage() {
       <section className="section bg-ink-50">
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.4fr]">
           <SectionHeading
-            eyebrow="Options by product"
-            title="What you can customize."
+            eyebrow="Options by Product"
+            title="What You Can Customize"
             lead="These are the options our customers use most. If you need something else, ask; we source to specification."
           />
           <div className="overflow-hidden rounded-2xl border border-ink-200 bg-white">
@@ -142,8 +142,8 @@ export default function CustomKittingPage() {
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <div>
             <SectionHeading
-              eyebrow="Try before you commit"
-              title="Samples and pilot batches."
+              eyebrow="Try Before You Commit"
+              title="Samples and Pilot Batches"
               lead="We understand the need to evaluate before full-scale purchasing. Samples or small-batch orders can be arranged for most product categories, subject to availability and regulatory status."
             />
             <p className="mt-6 text-ink-600">
@@ -162,7 +162,7 @@ export default function CustomKittingPage() {
         </div>
       </section>
 
-      <CtaBand title="Let's design your kit." />
+      <CtaBand title="Let's Design Your Kit" />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
     </>
   );

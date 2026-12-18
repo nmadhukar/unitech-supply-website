@@ -7,7 +7,7 @@ import { pageMetadata } from '@/lib/metadata';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Quality & Compliance',
+  title: 'Quality and Compliance',
   description:
     'Products from FDA-registered, GMP-compliant and ISO-certified facilities, with COAs, SDSs, batch documentation and traceability for every unit we deliver.',
   path: '/quality',
@@ -15,28 +15,28 @@ export const metadata = pageMetadata({
 
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Quality & compliance', path: '/quality' },
+  { name: 'Quality and Compliance', path: '/quality' },
 ];
 
 const PRINCIPLES = [
   {
     icon: Icon.Factory,
-    title: 'Qualified sources',
+    title: 'Qualified Sources',
     body: 'All products come from FDA-registered, GMP-compliant and ISO-certified manufacturing facilities. Every supplier is qualified before we buy from them.',
   },
   {
     icon: Icon.Doc,
-    title: 'Complete documentation',
+    title: 'Complete Documentation',
     body: 'Certificates of Analysis, Safety Data Sheets and technical specifications are available for all products.',
   },
   {
     icon: Icon.Layers,
-    title: 'Batch-level traceability',
+    title: 'Batch-Level Traceability',
     body: 'We keep batch-level documentation and use serialized tracking where applicable, so every unit can be traced.',
   },
   {
     icon: Icon.Shield,
-    title: 'Inspected before dispatch',
+    title: 'Inspected Before Dispatch',
     body: 'All products are inspected and verified before they leave us, so what arrives matches what you specified.',
   },
 ];
@@ -51,17 +51,17 @@ const FRAMEWORKS = [
 const DOCS = [
   ['Certificate of Analysis (COA)', 'All products'],
   ['Safety Data Sheet (SDS)', 'All products'],
-  ['Technical specifications', 'All products'],
-  ['Drug Master File (DMF) information', 'Registered APIs, on request under confidentiality agreement'],
-  ['Packout validation support', 'Cold chain configurations'],
+  ['Technical Specifications', 'All products'],
+  ['Drug Master File (DMF) Information', 'Registered APIs, on request under confidentiality agreement'],
+  ['Packout Validation Support', 'Cold chain configurations'],
 ];
 
 export default function QualityPage() {
   return (
     <>
       <PageHero
-        eyebrow="Quality & compliance"
-        title="Every unit sourced, documented and traceable."
+        eyebrow="Quality and Compliance"
+        title="Every Unit Sourced, Documented and Traceable"
         lead="Quality is not a department at Unitech. It is how we choose suppliers, how we keep records and how we check every order before it ships."
         crumbs={crumbs}
       />
@@ -85,8 +85,8 @@ export default function QualityPage() {
         <div className="container-x grid gap-12 lg:grid-cols-2">
           <div>
             <SectionHeading
-              eyebrow="Regulatory frameworks"
-              title="Aligned with U.S. and global standards."
+              eyebrow="Regulatory Frameworks"
+              title="Aligned with U.S. and Global Standards"
               lead="Depending on the product, our sourcing aligns with the frameworks below. Ask us for the documents that apply to the items you buy."
             />
           </div>
@@ -105,7 +105,7 @@ export default function QualityPage() {
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.3fr]">
           <SectionHeading
             eyebrow="Documentation"
-            title="The paperwork, ready when you need it."
+            title="The Paperwork, Ready When You Need It"
             lead={
               <>
                 Request documents from{' '}
@@ -124,7 +124,7 @@ export default function QualityPage() {
                     Document
                   </th>
                   <th scope="col" className="px-5 py-3 font-semibold">
-                    Available for
+                    Available For
                   </th>
                 </tr>
               </thead>
@@ -156,7 +156,7 @@ export default function QualityPage() {
         </div>
       </section>
 
-      <CtaBand title="Need documents for an audit or a supplier review?" lead="Tell us the products and documents you need and our team will prepare them." />
+      <CtaBand title="Need Documents for an Audit or Supplier Review?" lead="Tell us the products and documents you need and our team will prepare them." />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
     </>
   );

@@ -114,8 +114,8 @@ export function Mailer({ label = 'ThermPak', ...props }: PieceProps & { label?: 
       <text x="86" y="110" fontSize="15" fontWeight="800" fill="#152985" fontStyle="italic" fontFamily="Inter, system-ui, sans-serif">
         Unitech
       </text>
-      <text x="86" y="124" fontSize="8.5" fontWeight="600" fill="#066a32" letterSpacing="1.6" fontFamily="Inter, system-ui, sans-serif">
-        {label.toUpperCase()}
+      <text x="86" y="125" fontSize="10" fontWeight="700" fill="#066a32" fontFamily="Inter, system-ui, sans-serif">
+        {label}
       </text>
       <rect x="50" y="140" width="100" height="5" rx="2.5" fill="#dbe2ee" />
       <rect x="50" y="151" width="70" height="5" rx="2.5" fill="#dbe2ee" />
@@ -124,7 +124,7 @@ export function Mailer({ label = 'ThermPak', ...props }: PieceProps & { label?: 
       <Snowflake x={155} y={212} s={0.95} />
       <rect x="18" y="196" width="72" height="30" rx="6" fill="#fff" opacity="0.85" />
       <text x="54" y="216" textAnchor="middle" fontSize="12" fontWeight="700" fill="#147fab" fontFamily="Inter, system-ui, sans-serif">
-        2-8 °C
+        2–8 °C
       </text>
     </g>
   );
@@ -239,8 +239,8 @@ export function KitSleeve(props: PieceProps) {
       <text x="20" y="41" fontSize="9" fontWeight="700" fill="#152985" fontFamily="Inter, system-ui, sans-serif">
         Medication tracking card
       </text>
-      <text x="115" y="84" textAnchor="middle" fontSize="22" fontWeight="900" fill="#152985" letterSpacing="0.5" fontFamily="Inter, system-ui, sans-serif">
-        INJECTION KIT
+      <text x="115" y="84" textAnchor="middle" fontSize="24" fontWeight="800" fill="#152985" fontFamily="Inter, system-ui, sans-serif">
+        Injection Kit
       </text>
       <rect x="14" y="98" width="46" height="20" rx="3" fill="#f1f4fd" stroke="#c6d1f4" />
       <rect x="66" y="98" width="46" height="20" rx="3" fill="#f1f4fd" stroke="#c6d1f4" />
@@ -318,7 +318,7 @@ export function DbsCard(props: PieceProps) {
       <rect x="0" y="0" width="150" height="20" rx="6" fill="#e2e8fa" />
       <path d="M0 14h150v6H0Z" fill="#e2e8fa" />
       <text x="10" y="14" fontSize="9" fontWeight="800" fill="#152985" fontFamily="Inter, system-ui, sans-serif">
-        DBS CARD
+        DBS Card
       </text>
       {[22, 49, 76, 103, 130].map((cx, i) => (
         <g key={cx}>

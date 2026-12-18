@@ -24,41 +24,41 @@ export function generateMetadata({ params }: { params: { category: string } }): 
 }
 
 const PACKOUT_TABLE: Table = {
-  title: 'Seasonal packout guide',
+  title: 'Seasonal Packout Guide',
   caption:
     'Hold times are based on Unitech validation data. Results depend on ambient profile, ice-pack conditioning and payload; we can help validate your lanes.',
-  columns: ['Shipping scenario', 'Season', 'Recommended configuration', 'Temperature hold'],
+  columns: ['Shipping Scenario', 'Season', 'Recommended Configuration', 'Temperature Hold'],
   rows: PACKOUT_GUIDE.map((r) => [`${r.scenario} (${r.transit})`, r.season, r.configuration, r.hold]),
 };
 
 const VIAL_COMPARE: Table = {
-  title: 'Flip-off vs. snap-on seal sets',
-  columns: ['', 'Flip-off seal sets', 'Snap-on seal sets'],
+  title: 'Flip-Off Seal Sets vs. Snap-On Cap Sets',
+  columns: ['', 'Flip-Off Seal Sets', 'Snap-On Cap Sets'],
   rows: [
-    ['Product code', 'PHA-CAP-FO-SET', 'PHA-CAP-O-SET'],
+    ['Product Code', 'PHA-CAP-FO-SET', 'PHA-CAP-O-SET'],
     ['Closure', 'Flip-off seal', 'Nested plastic snap-on cap'],
-    ['Best for', 'Aseptic filling, sterile compounding, biologics', 'Automated aseptic filling and labeling lines'],
-    ['Vial sizes', '2R to 50R', '2R to 50R'],
-    ['Stopper / seal sizes', '13 mm, 20 mm', '13 mm, 20 mm'],
+    ['Best For', 'Aseptic filling, sterile compounding, biologics', 'Automated aseptic filling and labeling lines'],
+    ['Vial Sizes', '2R–50R', '2R–50R'],
+    ['Stopper and Seal Sizes', '13 mm, 20 mm', '13 mm, 20 mm'],
     ['Sterilization', 'Vials EO; stoppers and seals gamma', 'Vials EO; stoppers and caps gamma'],
     ['Packaging', 'Nest tray or PP box', 'Nest tray or PP box'],
   ],
 };
 
 const KIT_COMPARE: Table = {
-  title: 'Collection kits at a glance',
-  columns: ['Kit', 'Sample', 'What is inside', 'Minimum order'],
+  title: 'Collection Kits at a Glance',
+  columns: ['Kit', 'Sample', 'What Is Inside', 'Minimum Order'],
   rows: [
     ['Swab', 'Nasal or vaginal swab', 'Flocked swab with breakable shaft, 10 mL transport-medium tube', '500 sets'],
-    ['Oral fluid', 'Saliva', '10 mL funnel tube, 2 mL preservative tube, leak-proof bag', '500 sets'],
+    ['Oral Fluid', 'Saliva', '10 mL funnel tube, 2 mL preservative tube, leak-proof bag', '500 sets'],
     ['Urine', 'Urine', '30 mL cup, transfer-medium tube, pipette, biohazard bag, labels', '500 sets'],
-    ['Dried blood spot', 'Capillary blood', 'DBS card, 2 lancets, 2 alcohol pads, bandage, specimen bag', '500 sets'],
+    ['Dried Blood Spot', 'Capillary blood', 'DBS card, 2 lancets, 2 alcohol pads, bandage, specimen bag', '500 sets'],
   ],
 };
 
 const PHARMACY_STEPS = [
   { title: 'Configure', body: 'Pick components, or start from our standard 6+6+1+1 injection kit.' },
-  { title: 'Pre-pack', body: 'We assemble vials, instructions and components into one shipment-ready unit.' },
+  { title: 'Pre-Pack', body: 'We assemble vials, instructions and components into one shipment-ready unit.' },
   { title: 'Ship', body: 'Kits drop into your pharmacy workflow, ready for direct-to-patient mailing.' },
 ];
 
@@ -68,14 +68,14 @@ function CategoryExtras({ slug }: { slug: CategorySlug }) {
       <section className="section bg-ink-50">
         <div className="container-x">
           <SectionHeading
-            eyebrow="Packout guide"
-            title="Choose the right configuration for the lane and the season."
+            eyebrow="Packout Guide"
+            title="Choose the Right Configuration for the Lane and the Season"
             lead="Warm-season shipments need more insulation than cold-season ones. These validated configurations cover express and ground parcel service."
           />
           <div className="mt-12 grid gap-8 lg:grid-cols-[1fr_1.1fr]">
             <HoldTimeChart />
             <figure className="card overflow-hidden p-6 sm:p-8">
-              <figcaption className="text-base font-semibold text-navy-950">ThermPak dual-layer vs. other mailers</figcaption>
+              <figcaption className="text-base font-semibold text-navy-950">ThermPak Dual-Layer vs. Other Mailers</figcaption>
               <p className="mt-1 text-sm text-ink-500">Validation data: product temperature over 55 hours (Unitech in green).</p>
               <Image
                 src="/images/charts/thermpak-validation-curve.webp"
@@ -99,7 +99,7 @@ function CategoryExtras({ slug }: { slug: CategorySlug }) {
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.3fr]">
           <SectionHeading
             eyebrow="Compare"
-            title="Two closure systems, one standard of sterility."
+            title="Two Closure Systems, One Standard of Sterility"
             lead="Both sets use EO-sterilized glass vials with gamma-irradiated chlorobutyl stoppers. Choose the closure that suits your line."
           />
           <DataTable table={VIAL_COMPARE} />
@@ -112,8 +112,8 @@ function CategoryExtras({ slug }: { slug: CategorySlug }) {
       <section className="section bg-ink-50">
         <div className="container-x">
           <SectionHeading
-            eyebrow="Kitting workflow"
-            title="Three steps from component list to patient's door."
+            eyebrow="Kitting Workflow"
+            title="Three Steps from Component List to Patient's Door"
             lead="Stop assembling the same kit by hand for every prescription. We do it once, to your specification, at scale."
           />
           <ol className="mt-12 grid gap-6 md:grid-cols-3">
@@ -135,7 +135,7 @@ function CategoryExtras({ slug }: { slug: CategorySlug }) {
       <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.5fr]">
         <SectionHeading
           eyebrow="Compare"
-          title="Pick the kit that fits the test."
+          title="Pick the Kit That Fits the Test"
           lead="All kits are single-use, designed for self-collection or professional collection, and can carry your branding and barcodes."
         />
         <DataTable table={KIT_COMPARE} />
@@ -166,10 +166,10 @@ export default function CategoryPage({ params }: { params: { category: string } 
       >
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/contact#quote" className="btn-light">
-            Request a quote <Icon.Arrow className="h-4 w-4" />
+            Request a Quote <Icon.Arrow className="h-4 w-4" />
           </Link>
           <a href="#products" className="btn-ghost-light">
-            See {products.length} products
+            See {products.length} Products
           </a>
         </div>
       </PageHero>
@@ -177,7 +177,12 @@ export default function CategoryPage({ params }: { params: { category: string } 
       <section className="section">
         <div className="container-x grid gap-12 lg:grid-cols-[1.3fr_1fr]">
           <div className="prose-site max-w-none">
-            <h2 className="!mt-0">{c.name} from Unitech Supply</h2>
+            <div className="not-prose mb-8 rounded-2xl border border-ink-200 bg-ink-50 p-6">
+              <p className="text-sm font-semibold text-leaf-700">The Challenge</p>
+              <p className="mt-1 font-display text-lg font-bold text-navy-950">{c.challenge.title}</p>
+              <p className="mt-2 !mb-0 text-ink-600">{c.challenge.body}</p>
+            </div>
+            <h2 className="!mt-0">Our Solution</h2>
             {c.intro.map((para) => (
               <p key={para} className="text-lg">
                 {para}
@@ -185,7 +190,7 @@ export default function CategoryPage({ params }: { params: { category: string } 
             ))}
           </div>
           <div className="card self-start p-7">
-            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-leaf-700">At a glance</p>
+            <p className="text-base font-semibold text-leaf-700">At a Glance</p>
             <div className="mt-5">
               <CheckList items={c.points} />
             </div>
@@ -208,7 +213,7 @@ export default function CategoryPage({ params }: { params: { category: string } 
 
       <section className="section">
         <div className="container-x">
-          <SectionHeading eyebrow="Who uses it" title={`${c.name} for every link in the chain.`} />
+          <SectionHeading eyebrow="Who Uses It" title={`${c.name} for Every Link in the Chain`} />
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {industries.map((ind) => {
               const I = ind.icon;

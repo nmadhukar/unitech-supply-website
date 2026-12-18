@@ -82,8 +82,8 @@ export function HeroArt({ className = '' }: { className?: string }) {
       <g transform="translate(404 302)">
         <g filter={`url(#${p}-shadow)`} className="animate-float">
         <rect width="178" height="132" rx="16" fill="#fff" />
-        <text x="16" y="26" fontSize="10" fontWeight="700" fill="#5b6b80" letterSpacing="1.2" fontFamily="Inter, system-ui, sans-serif">
-          HOLD TIME
+        <text x="16" y="26" fontSize="11" fontWeight="700" fill="#5b6b80" fontFamily="Inter, system-ui, sans-serif">
+          Hold Time
         </text>
         <text x="16" y="56" fontSize="28" fontWeight="800" fill="#0a1440" fontFamily="Inter, system-ui, sans-serif">
           55 h
@@ -120,10 +120,10 @@ export function HeroArt({ className = '' }: { className?: string }) {
         <circle cx="29" cy="29" r="15" fill="#7eba24" />
         <path d="m22.5 29.5 4.3 4.3 8.5-9" fill="none" stroke="#0a1440" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
         <text x="54" y="26" fontSize="12.5" fontWeight="700" fill="#fff" fontFamily="Inter, system-ui, sans-serif">
-          Validated packouts
+          Validated Packouts
         </text>
         <text x="54" y="42" fontSize="10" fill="#c6d1f4" fontFamily="Inter, system-ui, sans-serif">
-          Seasonal SOP support
+          Seasonal SOP Support
         </text>
         </g>
       </g>

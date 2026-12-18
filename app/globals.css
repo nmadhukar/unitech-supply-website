@@ -78,16 +78,16 @@
     @apply py-14 sm:py-16;
   }
 
-  /* Small uppercase label above headings. leaf-700 keeps 4.5:1 on white and the light tints. */
+  /* Small label above headings, in Title Case (never all caps). leaf-700 keeps 4.5:1 on white. */
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-leaf-700;
+    @apply inline-flex items-center gap-2.5 text-sm font-semibold text-leaf-700;
   }
   .eyebrow::before {
     content: '';
     @apply inline-block h-px w-6 bg-leaf-400;
   }
   .eyebrow-light {
-    @apply inline-flex items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-leaf-300;
+    @apply inline-flex items-center gap-2.5 text-sm font-semibold text-leaf-300;
   }
   .eyebrow-light::before {
     content: '';
@@ -145,6 +145,11 @@
 }
 
 @layer utilities {
+  /* Grid items may shrink below their content width, so wide tables scroll inside their
+     own box instead of widening the page on small screens. */
+  .grid > * {
+    min-width: 0;
+  }
   /* Subtle dotted grid used behind hero art and section headers */
   .bg-dots {
     background-image: radial-gradient(rgba(21, 41, 133, 0.12) 1px, transparent 1px);

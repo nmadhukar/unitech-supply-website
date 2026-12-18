@@ -17,14 +17,14 @@ const crumbs = [
   { name: 'FAQ', path: '/faq' },
 ];
 
-const GROUPS: Faq['group'][] = ['Working with us', 'Ordering', 'Quality & compliance', 'Products'];
+const GROUPS: Faq['group'][] = ['Working with Us', 'Ordering', 'Quality and Compliance', 'Products'];
 
 export default function FaqPage() {
   return (
     <>
       <PageHero
         eyebrow="FAQ"
-        title="Frequently asked questions"
+        title="Frequently Asked Questions"
         lead="Quick answers about ordering, documentation, compliance and our products. Can't find what you need? Call 800-662-0130."
         crumbs={crumbs}
       />
